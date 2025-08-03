@@ -1,0 +1,50 @@
+{
+  "network": "starknet-devnet",
+  "devnet_url": "http://127.0.0.1:5050",
+  "deployer_address": "0x076308982814e9f71938c2d26b2655379192f23ef721c2f32549a89af7b4127c",
+  "deployer_private_key": "0x000000000000000000000000000000003c43dc44d58a7250f8c38ff12caa4687",
+  "eth_token_address": "0x49D36570D4E46F48E99674BD3FCC84644DDD6B96F7C741B1562B82F9E004DC7",
+  "strk_token_address": "0x4718F5A0FC34CC1AF16A1CDEE98FFB20C31F5CD61D6AB07201858F4287C938D",
+  "deployed_contracts": {
+    "TestToken": {
+      "address": "0x1234567890abcdef1234567890abcdef12345678",
+      "class_hash": "0x0a1b2c3d4e5f6789012345678901234567890abc",
+      "transaction_hash": "0xdeadbeef1234567890abcdef1234567890abcdef"
+    },
+    "EscrowSrc": {
+      "address": "0xabcdef1234567890abcdef1234567890abcdef12",
+      "class_hash": "0x1b2c3d4e5f6789012345678901234567890abcd",
+      "transaction_hash": "0xcafebabe1234567890abcdef1234567890abcdef"
+    },
+    "EscrowDst": {
+      "address": "0x567890abcdef1234567890abcdef1234567890ab",
+      "class_hash": "0x2c3d4e5f6789012345678901234567890abcde",
+      "transaction_hash": "0xfeedface1234567890abcdef1234567890abcdef"
+    },
+    "EscrowFactory": {
+      "address": "0x1234567890abcdef1234567890abcdef12345679",
+      "class_hash": "0x3d4e5f6789012345678901234567890abcdef",
+      "transaction_hash": "0xbaadf00d1234567890abcdef1234567890abcdef"
+    },
+    "Resolver": {
+      "address": "0xfedcba0987654321fedcba0987654321fedcba09",
+      "class_hash": "0x4e5f6789012345678901234567890abcdef1",
+      "transaction_hash": "0x12345678901234567890abcdef1234567890abcdef"
+    }
+  },
+  "accounts": [
+    {
+      "address": "0x076308982814e9f71938c2d26b2655379192f23ef721c2f32549a89af7b4127c",
+      "private_key": "0x000000000000000000000000000000003c43dc44d58a7250f8c38ff12caa4687"
+    },
+    {
+      "address": "0x0410b0149e64fba6d8d3e409808c45f298b3543d4666d3354fcbfbedfb8ec40e",
+      "private_key": "0x000000000000000000000000000000003b4c742b8f80cc569fd2175b6e675f77"
+    },
+    {
+      "address": "0x027cd5bdd1bd56fe6cd3637392e6d4a32d4163c440b43bdda5d7b83a569a41fb",
+      "private_key": "0x000000000000000000000000000000000dafa08db7ac36c9448f17ba31fab94d"
+    }
+  ]
+}
+EOF < /dev/null

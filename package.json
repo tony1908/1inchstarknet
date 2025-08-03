@@ -1,0 +1,23 @@
+{
+  "name": "1inch-fusion-cross-chain-swap",
+  "version": "1.0.0",
+  "description": "1inch Fusion+ Cross-Chain Atomic Swap: EVM ↔ Starknet",
+  "type": "module",
+  "main": "run-cross-chain-swap.js",
+  "scripts": {
+    "demo": "node demo.js"
+  },
+  "dependencies": {
+    "ethers": "^6.13.2",
+    "starknet": "^6.11.0",
+    "axios": "^1.7.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.5.0"
+  },
+  "author": "1inch",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "network": "starknet-devnet",
+  "devnet_url": "http://127.0.0.1:5050",
+  "timestamp": 1754059994,
+  "accounts": {
+    "deployer": {
+      "address": "0x76308982814e9f71938c2d26b2655379192f23ef721c2f32549a89af7b4127c",
+      "private_key": "0x3c43dc44d58a7250f8c38ff12caa4687"
+    },
+    "user": {
+      "address": "0x410b0149e64fba6d8d3e409808c45f298b3543d4666d3354fcbfbedfb8ec40e",
+      "private_key": "0x3b4c742b8f80cc569fd2175b6e675f77"
+    }
+  },
+  "deployed_contracts": {
+    "TestToken": {
+      "address": "0xffffffffffffffffefe52d7b47714329",
+      "class_hash": "0x4bc84161994d36ff",
+      "tx_hash": "0xf66a9faa5afbb803"
+    },
+    "EscrowSrc": {
+      "address": "0xffffffffffffffffe1c35eef28d50c5f",
+      "class_hash": "0x1f6998b3fd1910f1",
+      "tx_hash": "0xe1440a5ad6eac265"
+    },
+    "EscrowDst": {
+      "address": "0x00000000000000001f885f22e4b48de6",
+      "class_hash": "0xbb67bfa9425c3fbc",
+      "tx_hash": "0x6bcff539a8895ffc"
+    },
+    "Resolver": {
+      "address": "0xffffffffffffffffd54f4481b19e39a3",
+      "class_hash": "0x0cf70bdac7abdc6c",
+      "tx_hash": "0x7f8f523091650fa7"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+[package]
+name = "fusion_plus_starknet"
+version = "0.1.0"
+edition = "2024_07"
+
+[dependencies]
+starknet = "2.8.4"
+
+[[target.starknet-contract]]
+sierra = true
+
+[scripts]
+test = "scarb cairo-test -f"

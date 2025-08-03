@@ -1,0 +1,25 @@
+{
+  "network": "starknet-devnet",
+  "devnet_url": "http://127.0.0.1:5050",
+  "timestamp": 1754060393,
+  "deployer": {
+    "initial_balance": "1000000000000000000000",
+    "address": "0x76308982814e9f71938c2d26b2655379192f23ef721c2f32549a89af7b4127c",
+    "public_key": "0x7067dc52cec6f2562978008a0a60cad5cf260bba24daef4046bd185252287a0",
+    "private_key": "0x3c43dc44d58a7250f8c38ff12caa4687",
+    "balance": null
+  },
+  "user": {
+    "initial_balance": "1000000000000000000000",
+    "address": "0x410b0149e64fba6d8d3e409808c45f298b3543d4666d3354fcbfbedfb8ec40e",
+    "public_key": "0x41ea066b933cd7d0c125323cf6c918560a8b8a5386c1ee58219ccde00a5a972",
+    "private_key": "0x3b4c742b8f80cc569fd2175b6e675f77",
+    "balance": null
+  },
+  "deployed_contracts": {
+    "TestToken": "0x000000000000000071a4233f9fa4fb6b",
+    "EscrowSrc": "0x00000000000000006c83f687563e107e",
+    "EscrowDst": "0x00000000000000007559a61f038f395f",
+    "Resolver": "0xffffffffffffffffc7f872c6c013422a"
+  }
+}
